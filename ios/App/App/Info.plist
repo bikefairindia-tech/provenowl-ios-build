@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>ProvenOwl</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.928494728387-pqkng394j8t9caav5lrtll17rkup7tei</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>provenowl</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NFCReaderUsageDescription</key>
+	<string>Read an Owl Card to check it is genuine, or your passport chip for Owl One. Passport details stay on your iPhone.</string>
+	<key>com.apple.developer.nfc.readersession.iso7816.select-identifiers</key>
+	<array>
+		<string>A0000002471001</string>
+		<string>D2760000850101</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>ProvenOwl uses the camera for the live selfie check that proves you are a real person, and to scan Owl Card QR codes.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>ProvenOwl uses the microphone only during voice and video calls you start or accept.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Save your Owl Card or a receipt to Photos.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Choose a photo for your profile or attach a proof document.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleDarkContent</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Light</string>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<true/>
+	<key>UIApplicationShortcutItems</key>
+	<array>
+		<dict>
+			<key>UIApplicationShortcutItemType</key>
+			<string>com.provenowl.app.scam</string>
+			<key>UIApplicationShortcutItemTitle</key>
+			<string>Is this a scam?</string>
+			<key>UIApplicationShortcutItemSubtitle</key>
+			<string>Check a message or link</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key>
+			<string>exclamationmark.bubble</string>
+			<key>UIApplicationShortcutItemUserInfo</key>
+			<dict>
+				<key>path</key>
+				<string>/immune</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>UIApplicationShortcutItemType</key>
+			<string>com.provenowl.app.pay</string>
+			<key>UIApplicationShortcutItemTitle</key>
+			<string>Check before you pay</string>
+			<key>UIApplicationShortcutItemSubtitle</key>
+			<string>Phone, UPI or Owl ID</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key>
+			<string>checkmark.shield</string>
+			<key>UIApplicationShortcutItemUserInfo</key>
+			<dict>
+				<key>path</key>
+				<string>/check</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>UIApplicationShortcutItemType</key>
+			<string>com.provenowl.app.meet</string>
+			<key>UIApplicationShortcutItemTitle</key>
+			<string>Safe meet</string>
+			<key>UIApplicationShortcutItemSubtitle</key>
+			<string>Family knows where you are</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key>
+			<string>mappin.and.ellipse</string>
+			<key>UIApplicationShortcutItemUserInfo</key>
+			<dict>
+				<key>path</key>
+				<string>/safe-meet</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>UIApplicationShortcutItemType</key>
+			<string>com.provenowl.app.sos</string>
+			<key>UIApplicationShortcutItemTitle</key>
+			<string>Emergency SOS</string>
+			<key>UIApplicationShortcutItemSubtitle</key>
+			<string>Hold to alert your circle</string>
+			<key>UIApplicationShortcutItemIconSymbolName</key>
+			<string>sos</string>
+			<key>UIApplicationShortcutItemUserInfo</key>
+			<dict>
+				<key>path</key>
+				<string>/sos</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

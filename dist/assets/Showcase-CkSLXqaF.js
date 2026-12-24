@@ -1,0 +1,1 @@
+import{Bn as e,Mn as t,Sn as n}from"./index-CNDWC-Nt.js";import{t as r}from"./OwlCard-B4LpytRG.js";var i=e(t(),1),a=n(),o=(0,i.forwardRef)(function({p:e},t){return(0,a.jsx)(`div`,{ref:t,children:(0,a.jsx)(r,{p:e})})});export{o as t};

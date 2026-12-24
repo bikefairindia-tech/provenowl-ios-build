@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ProvenOwl · Offline</title>
+<style>
+:root{--bg:#fff;--ink:#1d1d1f;--mut:#6e6e73;--accent:#0b7a53}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--ink:#f5f5f7;--mut:#a1a1a6}}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:-apple-system,'Inter',system-ui,sans-serif}
+main{min-height:100%;display:grid;place-content:center;justify-items:center;gap:14px;padding:24px;text-align:center}
+img{width:72px;height:72px;border-radius:18px}h1{margin:6px 0 0;font-size:1.4rem;letter-spacing:-.01em}p{margin:0;color:var(--mut);max-width:300px;line-height:1.45}
+button{margin-top:8px;height:48px;padding:0 28px;border:0;border-radius:12px;background:var(--accent);color:#fff;font:inherit;font-weight:600;font-size:1rem}
+</style></head>
+<body><main>
+<img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2545'/%3E%3Cpath d='M19 8C22 12 26 14 32 14S42 12 45 8C49.5 12.5 52 19 52 28 52 44 43 56 32 56S12 44 12 28C12 19 14.5 12.5 19 8Z' fill='%23fff'/%3E%3C/svg%3E" alt="">
+<h1>You’re offline</h1>
+<p>ProvenOwl needs the internet to check people and load chats. Connect to Wi-Fi or mobile data and try again.</p>
+<button onclick="location.href='https://provenowl.web.app/'">Try again</button>
+</main>
+<script>addEventListener('online',function(){location.href='https://provenowl.web.app/'})</script>
+</body></html>

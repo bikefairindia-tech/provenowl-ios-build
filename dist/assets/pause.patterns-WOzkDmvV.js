@@ -1,0 +1,1 @@
+var e={"{0} is about to pay":`{0} पैसे भेजने वाले हैं`,"What should {0} do?":`{0} को क्या करना चाहिए?`,"{0} answers":`{0} जवाब`,"{0} answer":`{0} जवाब`,"Likely scam: {0}":`संभावित ठगी: {0}`};export{e as default};
