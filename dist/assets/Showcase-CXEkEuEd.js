@@ -1,0 +1,1 @@
+import{$n as e,Gn as t,Mn as n}from"./index-BDU2dJ7W.js";import{t as r}from"./OwlCard-C-WelCOy.js";var i=e(t(),1),a=n(),o=(0,i.forwardRef)(function({p:e},t){return(0,a.jsx)(`div`,{ref:t,children:(0,a.jsx)(r,{p:e})})});export{o as t};
